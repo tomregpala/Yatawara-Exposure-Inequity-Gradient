@@ -1,8 +1,8 @@
 # Yatawara-Exposure-Inequity-Gradient
 
-This reproducible workflow conducts the statistical analyses as seen in our paper (https://doi.org/10.1016/j.aeaoa.2026.100492) through a series of scripts. Everything you need is contained within this repository. To setup, set RStudio's working directory to the folder containing the repository files and ensure the working directory includes:
+This reproducible R workflow runs the county-level analyses I built during the research for our paper (https://doi.org/10.1016/j.aeaoa.2026.100492) through a series of scripts. The paper's published analysis code and derived panel data are at https://github.com/anjana-yatawara/air-pollution-exposure-inequality. Everything you need is contained within this repository. To setup, set RStudio's working directory to the folder containing the repository files and ensure the working directory includes:
 
-1. Population_StatesCounty_2000-2023.csv
+1. Population_StatesCounty_2000_2023.csv
 2. MHIDataUSCounties.csv
 3. Scripts 01-07
 4. RStudio Vers. 2026.01.1 Build 403
